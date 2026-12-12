@@ -1,0 +1,41 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 1663 >> stream
+BT
+/F2 22 Tf 1 0 0 1 54 755 Tm (Gokula Dairy - Pitch Brief) Tj
+/F1 12 Tf 1 0 0 1 54 728 Tm (Smart Daily Milk Delivery & Automated Monthly Billing) Tj
+/F2 14 Tf 1 0 0 1 54 685 Tm (1. The Problem) Tj
+/F1 11 Tf 1 0 0 1 54 665 Tm (- Local dairies track daily 1L-2.5L deliveries and travel pauses on paper or WhatsApp.) Tj
+/F1 11 Tf 1 0 0 1 54 648 Tm (- Missed pause updates lead to wasted milk and end-of-month billing disputes.) Tj
+/F1 11 Tf 1 0 0 1 54 631 Tm (- Owners spend hours reconciling notebooks across dozens of households.) Tj
+/F2 14 Tf 1 0 0 1 54 592 Tm (2. Our Solution) Tj
+/F1 11 Tf 1 0 0 1 54 572 Tm (A single mobile-friendly web app with three focused views:) Tj
+/F1 11 Tf 1 0 0 1 54 554 Tm (- Household: Pause/resume delivery dates in one tap and view running monthly bill.) Tj
+/F1 11 Tf 1 0 0 1 54 537 Tm (- Staff: Auto-filtered route for today \\(paused homes skipped\\) with tap-to-deliver.) Tj
+/F1 11 Tf 1 0 0 1 54 520 Tm (- Owner: Real-time monthly ledger, total liters delivered, and projected revenue.) Tj
+/F2 14 Tf 1 0 0 1 54 481 Tm (3. Technical Architecture) Tj
+/F1 11 Tf 1 0 0 1 54 461 Tm (- Frontend: React + TypeScript + Vite with shared deterministic billing engine.) Tj
+/F1 11 Tf 1 0 0 1 54 444 Tm (- Backend: Supabase Postgres \\(households, pauses, deliveries\\) with RLS rules.) Tj
+/F1 11 Tf 1 0 0 1 54 427 Tm (- Demo Mode: Works offline/locally with 8 seeded households out of the box.) Tj
+/F2 14 Tf 1 0 0 1 54 388 Tm (4. Pilot Impact) Tj
+/F1 11 Tf 1 0 0 1 54 368 Tm (- Zero missed pause notifications for delivery staff.) Tj
+/F1 11 Tf 1 0 0 1 54 351 Tm (- Transparent day-by-day bill breakdown builds trust with households.) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001966 00000 n 
+0000002036 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2111
+%%EOF
